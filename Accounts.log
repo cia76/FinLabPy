@@ -1,0 +1,818 @@
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 22:47:29 - FinamPy.Accounts - INFO - - Итого: 87426.75
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97 : -608.3999999999992
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8 : 1507.9999999999995
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8 : 4172.300000000001
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 22:57:42 - FinamPy.Accounts - INFO - - Итого: 87426.75
+28.06.2026 23:03:23 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97 : -608.3999999999992
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8 : 1507.9999999999995
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8 : 4172.300000000001
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 23:03:24 - FinamPy.Accounts - INFO - - Итого: 87426.75
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97 : -608.3999999999992
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8 : 1507.9999999999995
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8 : 4172.300000000001
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 23:08:40 - FinamPy.Accounts - INFO - - Итого: 87426.75
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97 : -608.3999999999992
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8 : 1507.9999999999995
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8 : 4172.300000000001
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 23:10:14 - FinamPy.Accounts - INFO - - Итого: 87426.75
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97 : -608.3999999999992
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8 : 1507.9999999999995
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8 : 4172.300000000001
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 23:14:51 - FinamPy.Accounts - INFO - - Итого: 87426.75
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 120 @ 305.04 / 299.97 : -608.3999999999992
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.8 : 1507.9999999999995
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 265.8 : 4172.300000000001
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - - Свободные средства:
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO -   - 3256.35 RUB
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5071.43
+28.06.2026 23:15:47 - FinamPy.Accounts - INFO - - Итого: 87426.75
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 299.38 : 0.0
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 930.0 : 1172.0000000000005
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 264.02 : 3976.4999999999973
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5148.03
+29.06.2026 11:02:50 - FinamPy.Accounts - INFO - - Итого: 86848.16
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 299.46 : 0.0
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 929.3 : 1157.9999999999995
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 263.9 : 3963.299999999997
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5120.83
+29.06.2026 11:03:38 - FinamPy.Accounts - INFO - - Итого: 86820.96
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 299.31 : 0.0
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 927.0 : 1112.0000000000005
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 263.6 : 3930.300000000002
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5041.83
+29.06.2026 11:06:12 - FinamPy.Accounts - INFO - - Итого: 86741.96
+29.06.2026 11:07:41 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 299.17 : 0.0
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 927.8 : 1127.9999999999995
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 263.84 : 3956.6999999999966
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5084.23
+29.06.2026 11:07:42 - FinamPy.Accounts - INFO - - Итого: 86784.36
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 299.35 : 0.0
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 928.5 : 1142.0000000000005
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 263.76 : 3947.8999999999987
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5089.43
+29.06.2026 11:08:11 - FinamPy.Accounts - INFO - - Итого: 86789.56
+29.06.2026 12:11:07 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 12:11:07 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 304.09 : 0.0
+29.06.2026 12:11:07 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 948.0 : 1532.0000000000005
+29.06.2026 12:11:08 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 268.7 : 4491.299999999998
+29.06.2026 12:11:08 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 12:11:08 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 12:11:08 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6022.83
+29.06.2026 12:11:08 - FinamPy.Accounts - INFO - - Итого: 87722.96
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 304.95 : 0.0
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.7 : 1506.0000000000014
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 268.22 : 4438.500000000003
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5944.03
+29.06.2026 12:17:28 - FinamPy.Accounts - INFO - - Итого: 87644.16
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 304.92 : 0.0
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 948.9 : 1550.0
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 268.68 : 4489.1
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6038.63
+29.06.2026 12:26:31 - FinamPy.Accounts - INFO - - Итого: 87738.76
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 304.13 : 0.0
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.6 : 1504.000000000001
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 268.24 : 4440.700000000001
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5944.23
+29.06.2026 12:37:03 - FinamPy.Accounts - INFO - - Итого: 87644.36
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 303.92 : 0.0
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 946.1 : 1494.000000000001
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 268.12 : 4427.5
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5921.03
+29.06.2026 12:40:25 - FinamPy.Accounts - INFO - - Итого: 87621.16
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 303.0 : 0.0
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 941.8 : 1407.9999999999995
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 267.06 : 4310.9
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5718.43
+29.06.2026 13:19:11 - FinamPy.Accounts - INFO - - Итого: 87418.56
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 303.33 : 0.0
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 942.5 : 1422.0000000000005
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 267.26 : 4332.899999999999
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 5754.43
+29.06.2026 13:23:53 - FinamPy.Accounts - INFO - - Итого: 87454.56
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 308.19 : 0.0
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 979.9 : 2170.0
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 271.98 : 4852.100000000001
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 7021.63
+29.06.2026 21:23:31 - FinamPy.Accounts - INFO - - Итого: 88721.76
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 0 @ 0.0 / 308.39 : 0.0
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 979.7 : 2166.0000000000014
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 271.72 : 4823.500000000003
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - - Свободные средства:
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO -   - 39205.96 RUB
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6989.03
+29.06.2026 21:43:39 - FinamPy.Accounts - INFO - - Итого: 88689.16
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO - Номер счета 1683969
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 965.1 : 1874.000000000001
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 271.04 : 4748.700000000002
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO - - Свободные средства:
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO -   - 39152.63 RUB
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6622.23
+30.06.2026 21:25:46 - FinamPy.Accounts - INFO - - Итого: 88269.03
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO - Номер счета 1683969
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 965.1 : 1874.000000000001
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.98 : 4742.100000000001
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO - - Свободные средства:
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO -   - 39152.63 RUB
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6615.63
+30.06.2026 21:26:34 - FinamPy.Accounts - INFO - - Итого: 88262.43
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO - Номер счета 1683969
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 965.1 : 1874.000000000001
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 271.1 : 4755.300000000002
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO - - Свободные средства:
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO -   - 39152.63 RUB
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6628.83
+30.06.2026 21:36:55 - FinamPy.Accounts - INFO - - Итого: 88275.63
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO (Индекс IPO) 820 @ 8.11 / 6.27
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR (Вечный портфель Е) 9000 @ 9.18 / 6.72
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN (Green Economy) 1000 @ 7.46 / 4.81
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR (CyberSecurity) 1000 @ 7.36 / 6.16
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO (Biotech) 185 @ 7.36 / 6.79
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY (BuyBack Leaders) 1000 @ 6.93 / 6.49
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL (FinEx Акции российских компаний) 500 @ 43.72 / 29.05
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX (500 компаний США) 465 @ 8.89 / 7.5
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM (Доллар США) 0 @ 68.98 / 78.27
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0
+30.06.2026 21:49:55 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH (Технологии Америки) 108 @ 9.13 / 8.58
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS (Emerging Markets) 1000 @ 7.07 / 6.03
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD (Royal Gold) 1 @ 154.54 / 269.03
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO (Halozyme Therapeutics Inc) 1 @ 72.8 / 110.53
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ (Золото) 1000 @ 4.48 / 12.44
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиции 144223.82 + Свободные средства 65628.62 = 209852.44
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ (Вечный портфель) 272 @ 7.34 / 9.55
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ (Денежный рынок) 129 @ 158.36 / 159.9
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиции 20627.1 + Свободные средства 11637.44 = 32264.54
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - - Позиции 180554.69 + Свободные средства 208216.49 = 388771.18
+30.06.2026 21:49:56 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:49:57 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO (Индекс IPO) 820 @ 8.11 / 6.27: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR (Вечный портфель Е) 9000 @ 9.18 / 6.72: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN (Green Economy) 1000 @ 7.46 / 4.81: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR (CyberSecurity) 1000 @ 7.36 / 6.16: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO (Biotech) 185 @ 7.36 / 6.79: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY (BuyBack Leaders) 1000 @ 6.93 / 6.49: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL (FinEx Акции российских компаний) 500 @ 43.72 / 29.05: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX (500 компаний США) 465 @ 8.89 / 7.5: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM (Доллар США) 0 @ 68.98 / 78.27: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH (Технологии Америки) 108 @ 9.13 / 8.58: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS (Emerging Markets) 1000 @ 7.07 / 6.03: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD (Royal Gold) 1 @ 154.5 / 264.22: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO (Halozyme Therapeutics Inc) 1 @ 72.78 / 112.88: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ (Золото) 1000 @ 4.48 / 12.44: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиции 144221.48 + Свободные средства 65628.62 = 209850.1
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ (Вечный портфель) 272 @ 7.34 / 9.55: 0.0
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:52:43 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ (Денежный рынок) 129 @ 158.36 / 159.9: 0.0
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - - Позиции 20627.1 + Свободные средства 11637.44 = 32264.54
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03: 0.0
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:52:44 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:53:26 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO (Индекс IPO) 820 @ 8.11 / 6.27: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR (Вечный портфель Е) 9000 @ 9.18 / 6.72: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN (Green Economy) 1000 @ 7.46 / 4.81: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR (CyberSecurity) 1000 @ 7.36 / 6.16: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO (Biotech) 185 @ 7.36 / 6.79: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY (BuyBack Leaders) 1000 @ 6.93 / 6.49: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL (FinEx Акции российских компаний) 500 @ 43.72 / 29.05: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX (500 компаний США) 465 @ 8.89 / 7.5: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM (Доллар США) 0 @ 68.98 / 78.27: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH (Технологии Америки) 108 @ 9.13 / 8.58: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS (Emerging Markets) 1000 @ 7.07 / 6.03: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD (Royal Gold) 1 @ 154.49 / 258.66: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO (Halozyme Therapeutics Inc) 1 @ 72.78 / 117.63: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ (Золото) 1000 @ 4.48 / 12.44: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 144220.69 + Свободные средства 65628.62 = 209849.31
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ (Вечный портфель) 272 @ 7.34 / 9.55: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ (Денежный рынок) 129 @ 158.36 / 159.89: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 20625.809999999998 + Свободные средства 11637.44 = 32263.25
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03: 0.0
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:53:27 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:55:06 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO (Индекс IPO) 820 @ 8.11 / 6.27: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR (Вечный портфель Е) 9000 @ 9.18 / 6.72: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN (Green Economy) 1000 @ 7.46 / 4.81: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR (CyberSecurity) 1000 @ 7.36 / 6.16: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO (Biotech) 185 @ 7.36 / 6.79: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY (BuyBack Leaders) 1000 @ 6.93 / 6.49: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL (FinEx Акции российских компаний) 500 @ 43.72 / 29.05: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX (500 компаний США) 465 @ 8.89 / 7.5: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM (Доллар США) 0 @ 68.98 / 78.27: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH (Технологии Америки) 108 @ 9.13 / 8.58: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS (Emerging Markets) 1000 @ 7.07 / 6.03: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD (Royal Gold) 1 @ 154.49 / 251.53: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO (Halozyme Therapeutics Inc) 1 @ 72.78 / 116.05: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ (Золото) 1000 @ 4.48 / 12.44: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиции 144212.09 + Свободные средства 65628.62 = 209840.71
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ (Вечный портфель) 272 @ 7.34 / 9.55: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ (Денежный рынок) 129 @ 158.36 / 159.89: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиции 20625.809999999998 + Свободные средства 11637.44 = 32263.25
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03: 0.0
+30.06.2026 21:55:07 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:55:08 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:55:08 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO (Индекс IPO) 820 @ 8.11 / 6.27: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR (Вечный портфель Е) 9000 @ 9.18 / 6.72: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN (Green Economy) 1000 @ 7.46 / 4.81: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR (CyberSecurity) 1000 @ 7.36 / 6.16: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO (Biotech) 185 @ 7.36 / 6.79: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY (BuyBack Leaders) 1000 @ 6.93 / 6.49: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL (FinEx Акции российских компаний) 500 @ 43.72 / 29.05: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX (500 компаний США) 465 @ 8.89 / 7.5: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM (Доллар США) 0 @ 68.98 / 78.27: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:31 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH (Технологии Америки) 108 @ 9.13 / 8.58: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS (Emerging Markets) 1000 @ 7.07 / 6.03: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD (Royal Gold) 1 @ 154.48 / 251.52: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO (Halozyme Therapeutics Inc) 1 @ 72.78 / 121.59: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ (Золото) 1000 @ 4.48 / 12.44: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 144217.57 + Свободные средства 65628.62 = 209846.19
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ (Вечный портфель) 272 @ 7.34 / 9.55: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ (Денежный рынок) 129 @ 158.36 / 159.89: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 20625.809999999998 + Свободные средства 11637.44 = 32263.25
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03: 0.0
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:55:32 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO (Индекс IPO) 820 @ 8.11 / 6.27: -1508.8
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR (Вечный портфель Е) 9000 @ 9.18 / 6.72: -22140.0
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN (Green Economy) 1000 @ 7.46 / 4.81: -2650.0000000000005
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR (CyberSecurity) 1000 @ 7.36 / 6.16: -1200.0000000000002
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO (Biotech) 185 @ 7.36 / 6.79: -105.45000000000005
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY (BuyBack Leaders) 1000 @ 6.93 / 6.49: -439.9999999999995
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL (FinEx Акции российских компаний) 500 @ 43.72 / 29.05: -7334.999999999999
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX (500 компаний США) 465 @ 8.89 / 7.5: -646.3500000000003
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM (Доллар США) 0 @ 68.98 / 78.27: 0.0
+30.06.2026 21:55:56 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0: 618.0
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH (Технологии Америки) 108 @ 9.13 / 8.58: -59.40000000000008
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS (Emerging Markets) 1000 @ 7.07 / 6.03: -1040.0
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD (Royal Gold) 1 @ 154.48 / 251.52: 97.04000000000002
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO (Halozyme Therapeutics Inc) 1 @ 72.78 / 118.42: 45.64
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ (Золото) 1000 @ 4.48 / 12.44: 7959.999999999999
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0: 0.0
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 144214.44 + Свободные средства 65628.62 = 209843.06
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ (Вечный портфель) 272 @ 7.34 / 9.55: 601.1200000000002
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ (Денежный рынок) 129 @ 158.36 / 159.9: 198.65999999999897
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 20627.1 + Свободные средства 11637.44 = 32264.54
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03: 6239.239999999986
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:55:57 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO : -1508.8 (Индекс IPO) 820 @ 8.11 / 6.27
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR : -22140.0 (Вечный портфель Е) 9000 @ 9.18 / 6.72
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 : 0.0 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 / 0.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN : -2650.0000000000005 (Green Economy) 1000 @ 7.46 / 4.81
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR : -1200.0000000000002 (CyberSecurity) 1000 @ 7.36 / 6.16
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO : -105.45000000000005 (Biotech) 185 @ 7.36 / 6.79
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY : -439.9999999999995 (BuyBack Leaders) 1000 @ 6.93 / 6.49
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL : -7334.999999999999 (FinEx Акции российских компаний) 500 @ 43.72 / 29.05
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX : -646.3500000000003 (500 компаний США) 465 @ 8.89 / 7.5
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 : 0.0 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 / 0.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM : 0.0 (Доллар США) 0 @ 68.98 / 78.27
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 : 0.0 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 / 0.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 : 0.0 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 / 0.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 : 618.0 (Halozyme Therapeutics Inc) 2 @ 0.0 / 309.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH : -59.40000000000008 (Технологии Америки) 108 @ 9.13 / 8.58
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS : -1040.0 (Emerging Markets) 1000 @ 7.07 / 6.03
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD : 97.84 (Royal Gold) 1 @ 154.47 / 252.31
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO : 45.64 (Halozyme Therapeutics Inc) 1 @ 72.78 / 118.42
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ : 7959.999999999999 (Золото) 1000 @ 4.48 / 12.44
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 : 0.0 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 / 0.0
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиции 144215.22 + Свободные средства 65628.62 = 209843.84
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ : 601.1200000000002 (Вечный портфель) 272 @ 7.34 / 9.55
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:56:42 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ : 198.65999999999897 (Денежный рынок) 129 @ 158.36 / 159.9
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - - Позиции 20627.1 + Свободные средства 11637.44 = 32264.54
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT : 6239.239999999986 (ВИМ - Ликвидность) 89132 @ 1.96 / 2.03
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:56:43 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO : -1508.8 (Индекс IPO) 820 @ 8.11 -> 6.27
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR : -22140.0 (Вечный портфель Е) 9000 @ 9.18 -> 6.72
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 : 0.0 (Тинькофф Технологии заблокированные активы) 229 @ 0.0 -> 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN : -2650.0000000000005 (Green Economy) 1000 @ 7.46 -> 4.81
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR : -1200.0000000000002 (CyberSecurity) 1000 @ 7.36 -> 6.16
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO : -105.45000000000005 (Biotech) 185 @ 7.36 -> 6.79
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY : -439.9999999999995 (BuyBack Leaders) 1000 @ 6.93 -> 6.49
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL : -7334.999999999999 (FinEx Акции российских компаний) 500 @ 43.72 -> 29.05
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX : -646.3500000000003 (500 компаний США) 465 @ 8.89 -> 7.5
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 : 0.0 (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 -> 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM : 0.0 (Доллар США) 0 @ 68.98 -> 78.27
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 : 0.0 (Тинькофф Biotech заблокированные активы) 180 @ 0.0 -> 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 : 0.0 (Тинькофф США 500 заблокированные активы) 405 @ 0.0 -> 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 : 618.0 (Halozyme Therapeutics Inc) 2 @ 0.0 -> 309.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH : -59.40000000000008 (Технологии Америки) 108 @ 9.13 -> 8.58
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS : -1040.0 (Emerging Markets) 1000 @ 7.07 -> 6.03
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD : 90.69 (Royal Gold) 1 @ 154.49 -> 245.18
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO : 45.650000000000006 (Halozyme Therapeutics Inc) 1 @ 72.78 -> 118.43
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ : 7959.999999999999 (Золото) 1000 @ 4.48 -> 12.44
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 : 0.0 (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 -> 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 144208.17 + Свободные средства 65628.62 = 209836.79
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ : 601.1200000000002 (Вечный портфель) 272 @ 7.34 -> 9.55
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ : 198.65999999999897 (Денежный рынок) 129 @ 158.36 -> 159.9
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 20627.1 + Свободные средства 11637.44 = 32264.54
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT : 6239.239999999986 (ВИМ - Ликвидность) 89132 @ 1.96 -> 2.03
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 21:57:26 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 22:00:30 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO : -1508.8 rub (Индекс IPO) 820 @ 8.11 -> 6.27
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR : -22140.0 rub (Вечный портфель Е) 9000 @ 9.18 -> 6.72
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 : 0.0 rub (Тинькофф Технологии заблокированные активы) 229 @ 0.0 -> 0.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN : -2650.0000000000005 rub (Green Economy) 1000 @ 7.46 -> 4.81
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR : -1200.0000000000002 rub (CyberSecurity) 1000 @ 7.36 -> 6.16
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO : -105.45000000000005 rub (Biotech) 185 @ 7.36 -> 6.79
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY : -439.9999999999995 rub (BuyBack Leaders) 1000 @ 6.93 -> 6.49
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL : -7334.999999999999 rub (FinEx Акции российских компаний) 500 @ 43.72 -> 29.05
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX : -646.3500000000003 rub (500 компаний США) 465 @ 8.89 -> 7.5
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 : 0.0 rub (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 -> 0.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM : 0.0 rub (Доллар США) 0 @ 68.98 -> 78.27
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 : 0.0 rub (Тинькофф Biotech заблокированные активы) 180 @ 0.0 -> 0.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 : 0.0 rub (Тинькофф США 500 заблокированные активы) 405 @ 0.0 -> 0.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 : 618.0 rub (Halozyme Therapeutics Inc) 2 @ 0.0 -> 309.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH : -59.40000000000008 rub (Технологии Америки) 108 @ 9.13 -> 8.58
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS : -1040.0 rub (Emerging Markets) 1000 @ 7.07 -> 6.03
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD : 85.94999999999999 usd (Royal Gold) 1 @ 154.47 -> 240.42
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO : 45.64 usd (Halozyme Therapeutics Inc) 1 @ 72.78 -> 118.42
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ : 7959.999999999999 rub (Золото) 1000 @ 4.48 -> 12.44
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 : 0.0 rub (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 -> 0.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиции 144203.48 + Свободные средства 65628.62 = 209832.1
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ : 601.1200000000002 rub (Вечный портфель) 272 @ 7.34 -> 9.55
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиции 2597.6 + Свободные средства 4.85 = 2602.45
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ : 197.36999999999648 rub (Денежный рынок) 129 @ 158.36 -> 159.89
+30.06.2026 22:02:46 - TinvestPy.Accounts - INFO - - Позиции 20625.809999999998 + Свободные средства 11637.44 = 32263.25
+30.06.2026 22:02:47 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+30.06.2026 22:02:47 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT : 6239.239999999986 rub (ВИМ - Ликвидность) 89132 @ 1.96 -> 2.03
+30.06.2026 22:02:47 - TinvestPy.Accounts - INFO - - Позиции 180563.61 + Свободные средства 208216.49 = 388780.1
+30.06.2026 22:02:47 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+30.06.2026 22:02:47 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+01.07.2026 20:39:02 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+01.07.2026 20:39:02 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO : -1508.8 rub (Индекс IPO) 820 @ 8.11 -> 6.27
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR : -22140.0 rub (Вечный портфель Е) 9000 @ 9.18 -> 6.72
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 : 0.0 rub (Тинькофф Технологии заблокированные активы) 229 @ 0.0 -> 0.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN : -2650.0000000000005 rub (Green Economy) 1000 @ 7.46 -> 4.81
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR : -1200.0000000000002 rub (CyberSecurity) 1000 @ 7.36 -> 6.16
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO : -105.45000000000005 rub (Biotech) 185 @ 7.36 -> 6.79
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY : -439.9999999999995 rub (BuyBack Leaders) 1000 @ 6.93 -> 6.49
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL : -7334.999999999999 rub (FinEx Акции российских компаний) 500 @ 43.72 -> 29.05
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX : -646.3500000000003 rub (500 компаний США) 465 @ 8.89 -> 7.5
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 : 0.0 rub (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 -> 0.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM : 0.0 rub (Доллар США) 0 @ 68.98 -> 78.27
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 : 0.0 rub (Тинькофф Biotech заблокированные активы) 180 @ 0.0 -> 0.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 : 0.0 rub (Тинькофф США 500 заблокированные активы) 405 @ 0.0 -> 0.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 : 618.0 rub (Halozyme Therapeutics Inc) 2 @ 0.0 -> 309.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH : -59.40000000000008 rub (Технологии Америки) 108 @ 9.13 -> 8.58
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS : -1040.0 rub (Emerging Markets) 1000 @ 7.07 -> 6.03
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD : 121.27000000000001 usd (Royal Gold) 1 @ 153.58 -> 274.85
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO : 69.88000000000001 usd (Halozyme Therapeutics Inc) 1 @ 72.39 -> 142.27
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ : 7900.0 rub (Золото) 1000 @ 4.48 -> 12.38
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 : 0.0 rub (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 -> 0.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиции 144047.53999999998 + Свободные средства 65627.57 = 209675.11
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ : 590.24 rub (Вечный портфель) 272 @ 7.34 -> 9.51
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиции 2586.7200000000003 + Свободные средства 4.85 = 2591.57
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+01.07.2026 20:39:03 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ : 206.39999999999927 rub (Денежный рынок) 129 @ 158.36 -> 159.96
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - - Позиции 20634.840000000004 + Свободные средства 11474.9 = 32109.74
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT : 6239.239999999986 rub (ВИМ - Ликвидность) 89132 @ 1.96 -> 2.03
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - - Позиции 180634.90999999997 + Свободные средства 209173.88 = 389808.79
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+01.07.2026 20:39:04 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO - Номер счета 1683969
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 972.9 : 2030.0
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.9 : 4733.299999999997
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO - - Свободные средства:
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO -   - 39147.86 RUB
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6762.83
+01.07.2026 20:39:20 - FinamPy.Accounts - INFO - - Итого: 88404.86
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO - Номер счета 1683969
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 972.5 : 2022.0000000000005
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.84 : 4726.699999999997
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO - - Свободные средства:
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO -   - 39147.86 RUB
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6748.23
+01.07.2026 20:52:27 - FinamPy.Accounts - INFO - - Итого: 88390.26
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO - Номер счета 1683969
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 972.0 : 2012.0000000000005
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.86 : 4728.9000000000015
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO - - Свободные средства:
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO -   - 39147.86 RUB
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6740.43
+01.07.2026 20:53:59 - FinamPy.Accounts - INFO - - Итого: 88382.46
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO - Номер счета 1683969
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 972.0 : 2012.0000000000005
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.86 : 4728.9000000000015
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO - - Свободные средства:
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO -   - 39147.86 RUB
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6740.43
+01.07.2026 20:55:17 - FinamPy.Accounts - INFO - - Итого: 88382.46
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO - Номер счета 1683969
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 971.8 : 2007.9999999999995
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.86 : 4728.9000000000015
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO - - Свободные средства:
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO -   - 39147.86 RUB
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6736.43
+01.07.2026 20:57:46 - FinamPy.Accounts - INFO - - Итого: 88378.46
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO - Номер счета 1683969
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO - - Позиция TQBR.NVTK (Новатэк ао) 20 @ 871.4 / 971.1 : 1994.000000000001
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO - - Позиция TQBR.T (Т-Техно ао) 110 @ 227.87 / 270.78 : 4720.099999999997
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO - - Свободные средства:
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO -   - 39147.86 RUB
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 6713.63
+01.07.2026 21:03:04 - FinamPy.Accounts - INFO - - Итого: 88355.66
+04.07.2026 14:43:38 - FinamPy.Accounts - INFO - Номер счета 1683969
+04.07.2026 14:43:38 - FinamPy.Accounts - INFO - - Свободные средства:
+04.07.2026 14:43:38 - FinamPy.Accounts - INFO -   - 86175.84 RUB
+04.07.2026 14:43:38 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 0.0
+04.07.2026 14:43:38 - FinamPy.Accounts - INFO - - Итого: 86175.84
+04.07.2026 14:44:27 - FinamPy.Accounts - INFO - Номер счета 1683969
+04.07.2026 14:44:27 - FinamPy.Accounts - INFO - - Свободные средства:
+04.07.2026 14:44:27 - FinamPy.Accounts - INFO -   - 86175.84 RUB
+04.07.2026 14:44:27 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 0.0
+04.07.2026 14:44:27 - FinamPy.Accounts - INFO - - Итого: 86175.84
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQTF.TIPO : -1508.8 rub (Индекс IPO) 820 @ 8.11 -> 6.27
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQBR.TEUR : -22140.0 rub (Вечный портфель Е) 9000 @ 9.18 -> 6.72
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQIF.TECH2 : 0.0 rub (Тинькофф Технологии заблокированные активы) 229 @ 0.0 -> 0.0
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQTF.TGRN : -2650.0000000000005 rub (Green Economy) 1000 @ 7.46 -> 4.81
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQTF.TCBR : -1200.0000000000002 rub (CyberSecurity) 1000 @ 7.36 -> 6.16
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQBR.TBIO : -105.45000000000005 rub (Biotech) 185 @ 7.36 -> 6.79
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQTF.TBUY : -439.9999999999995 rub (BuyBack Leaders) 1000 @ 6.93 -> 6.49
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQTF.FXRL : -7334.999999999999 rub (FinEx Акции российских компаний) 500 @ 43.72 -> 29.05
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQBR.TSPX : -646.3500000000003 rub (500 компаний США) 465 @ 8.89 -> 7.5
+04.07.2026 14:44:41 - TinvestPy.Accounts - INFO - - Позиция TQIF.TEUR2 : 0.0 rub (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 -> 0.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция CNGDOTC.USD000UTSTOM : 0.0 rub (Доллар США) 0 @ 68.98 -> 77.23
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TBIO2 : 0.0 rub (Тинькофф Biotech заблокированные активы) 180 @ 0.0 -> 0.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TSPX2 : 0.0 rub (Тинькофф США 500 заблокированные активы) 405 @ 0.0 -> 0.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU_OTC.US40637H1095 : 618.0 rub (Halozyme Therapeutics Inc) 2 @ 0.0 -> 309.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция TQBR.TECH : -59.40000000000008 rub (Технологии Америки) 108 @ 9.13 -> 8.58
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция TQTF.TEMS : -1040.0 rub (Emerging Markets) 1000 @ 7.07 -> 6.03
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция SPBXM.RGLD : 120.61000000000001 usd (Royal Gold) 1 @ 153.61 -> 274.22
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция SPBXM.HALO : 4.590000000000003 usd (Halozyme Therapeutics Inc) 1 @ 72.41 -> 77.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TGLD@ : 8209.999999999998 rub (Золото) 1000 @ 4.48 -> 12.69
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция TQIF.TIPO2 : 0.0 rub (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 -> 0.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиции 144384.81 + Свободные средства 65615.38 = 210000.19
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TRUR@ : 576.6400000000003 rub (Вечный портфель) 272 @ 7.34 -> 9.46
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиции 2573.12 + Свободные средства 4.85 = 2577.97
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиция SPBRU.TMON@ : 241.22999999999692 rub (Денежный рынок) 129 @ 158.36 -> 160.23
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - - Позиции 20669.67 + Свободные средства 11464.34 = 32134.01
+04.07.2026 14:44:42 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+04.07.2026 14:44:43 - TinvestPy.Accounts - INFO - - Позиция SPBFUT.NAU6 : 4800.0 rub (NASD-9.26 Nasdaq 100) 16 @ 29427.0 -> 29727.0
+04.07.2026 14:44:43 - TinvestPy.Accounts - INFO - - Позиция SPBRU.LQDT : 6239.239999999986 rub (ВИМ – Ликвидность) 89132 @ 1.96 -> 2.03
+04.07.2026 14:44:43 - TinvestPy.Accounts - INFO - - Позиции 180991.44000000003 + Свободные средства 211373.15 = 392364.59
+04.07.2026 14:44:43 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+04.07.2026 14:44:43 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -1508.8 TQTF.TIPO  rub (Индекс IPO) 820 @ 8.11 -> 6.27
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -22140.0 TQBR.TEUR  rub (Вечный портфель Е) 9000 @ 9.18 -> 6.72
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : 0.0 TQIF.TECH2  rub (Тинькофф Технологии заблокированные активы) 229 @ 0.0 -> 0.0
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -2650.0000000000005 TQTF.TGRN  rub (Green Economy) 1000 @ 7.46 -> 4.81
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -1200.0000000000002 TQTF.TCBR  rub (CyberSecurity) 1000 @ 7.36 -> 6.16
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -105.45000000000005 TQBR.TBIO  rub (Biotech) 185 @ 7.36 -> 6.79
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -439.9999999999995 TQTF.TBUY  rub (BuyBack Leaders) 1000 @ 6.93 -> 6.49
+04.07.2026 14:45:32 - TinvestPy.Accounts - INFO - - Позиция : -7334.999999999999 TQTF.FXRL  rub (FinEx Акции российских компаний) 500 @ 43.72 -> 29.05
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : -646.3500000000003 TQBR.TSPX  rub (500 компаний США) 465 @ 8.89 -> 7.5
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 0.0 TQIF.TEUR2  rub (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 -> 0.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 0.0 CNGDOTC.USD000UTSTOM  rub (Доллар США) 0 @ 68.98 -> 77.23
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 0.0 TQIF.TBIO2  rub (Тинькофф Biotech заблокированные активы) 180 @ 0.0 -> 0.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 0.0 TQIF.TSPX2  rub (Тинькофф США 500 заблокированные активы) 405 @ 0.0 -> 0.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 618.0 SPBRU_OTC.US40637H1095  rub (Halozyme Therapeutics Inc) 2 @ 0.0 -> 309.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : -59.40000000000008 TQBR.TECH  rub (Технологии Америки) 108 @ 9.13 -> 8.58
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : -1040.0 TQTF.TEMS  rub (Emerging Markets) 1000 @ 7.07 -> 6.03
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 120.61000000000001 SPBXM.RGLD  usd (Royal Gold) 1 @ 153.61 -> 274.22
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 4.590000000000003 SPBXM.HALO  usd (Halozyme Therapeutics Inc) 1 @ 72.41 -> 77.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 8209.999999999998 SPBRU.TGLD@  rub (Золото) 1000 @ 4.48 -> 12.69
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 0.0 TQIF.TIPO2  rub (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 -> 0.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 144384.81 + Свободные средства 65615.38 = 210000.19
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 576.6400000000003 SPBRU.TRUR@  rub (Вечный портфель) 272 @ 7.34 -> 9.46
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 2573.12 + Свободные средства 4.85 = 2577.97
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 241.22999999999692 SPBRU.TMON@  rub (Денежный рынок) 129 @ 158.36 -> 160.23
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 20669.67 + Свободные средства 11464.34 = 32134.01
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 4800.0 SPBFUT.NAU6  rub (NASD-9.26 Nasdaq 100) 16 @ 29427.0 -> 29727.0
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиция : 6239.239999999986 SPBRU.LQDT  rub (ВИМ – Ликвидность) 89132 @ 1.96 -> 2.03
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 180991.44000000003 + Свободные средства 211373.15 = 392364.59
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+04.07.2026 14:45:33 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -1508.8  rub   TQTF.TIPO  (Индекс IPO) 820 @ 8.11 -> 6.27
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -22140.0  rub   TQBR.TEUR  (Вечный портфель Е) 9000 @ 9.18 -> 6.72
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub   TQIF.TECH2  (Тинькофф Технологии заблокированные активы) 229 @ 0.0 -> 0.0
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -2650.0000000000005  rub   TQTF.TGRN  (Green Economy) 1000 @ 7.46 -> 4.81
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -1200.0000000000002  rub   TQTF.TCBR  (CyberSecurity) 1000 @ 7.36 -> 6.16
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -105.45000000000005  rub   TQBR.TBIO  (Biotech) 185 @ 7.36 -> 6.79
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -439.9999999999995  rub   TQTF.TBUY  (BuyBack Leaders) 1000 @ 6.93 -> 6.49
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -7334.999999999999  rub   TQTF.FXRL  (FinEx Акции российских компаний) 500 @ 43.72 -> 29.05
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : -646.3500000000003  rub   TQBR.TSPX  (500 компаний США) 465 @ 8.89 -> 7.5
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub   TQIF.TEUR2  (Заблокированные активы «Вечный портфель EUR») 9000 @ 0.0 -> 0.0
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub   CNGDOTC.USD000UTSTOM  (Доллар США) 0 @ 68.98 -> 77.23
+04.07.2026 14:46:07 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub   TQIF.TBIO2  (Тинькофф Biotech заблокированные активы) 180 @ 0.0 -> 0.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub   TQIF.TSPX2  (Тинькофф США 500 заблокированные активы) 405 @ 0.0 -> 0.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 618.0  rub   SPBRU_OTC.US40637H1095  (Halozyme Therapeutics Inc) 2 @ 0.0 -> 309.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : -59.40000000000008  rub   TQBR.TECH  (Технологии Америки) 108 @ 9.13 -> 8.58
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : -1040.0  rub   TQTF.TEMS  (Emerging Markets) 1000 @ 7.07 -> 6.03
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 120.61000000000001  usd   SPBXM.RGLD  (Royal Gold) 1 @ 153.61 -> 274.22
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 4.590000000000003  usd   SPBXM.HALO  (Halozyme Therapeutics Inc) 1 @ 72.41 -> 77.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 8209.999999999998  rub   SPBRU.TGLD@  (Золото) 1000 @ 4.48 -> 12.69
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub   TQIF.TIPO2  (Тинькофф Индекс IPO заблокированные активы) 1369 @ 0.0 -> 0.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 144384.81 + Свободные средства 65615.38 = 210000.19
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 576.6400000000003  rub   SPBRU.TRUR@  (Вечный портфель) 272 @ 7.34 -> 9.46
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 2573.12 + Свободные средства 4.85 = 2577.97
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 241.22999999999692  rub   SPBRU.TMON@  (Денежный рынок) 129 @ 158.36 -> 160.23
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 20669.67 + Свободные средства 11464.34 = 32134.01
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 4800.0  rub   SPBFUT.NAU6  (NASD-9.26 Nasdaq 100) 16 @ 29427.0 -> 29727.0
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиция : 6239.239999999986  rub   SPBRU.LQDT  (ВИМ – Ликвидность) 89132 @ 1.96 -> 2.03
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 180991.44000000003 + Свободные средства 211373.15 = 392364.59
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+04.07.2026 14:46:08 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -1508.8  rub  @ 8.11 -> 6.27 TQTF.TIPO  (Индекс IPO) 820 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -22140.0  rub  @ 9.18 -> 6.72 TQBR.TEUR  (Вечный портфель Е) 9000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TECH2  (Тинькофф Технологии заблокированные активы) 229 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -2650.0000000000005  rub  @ 7.46 -> 4.81 TQTF.TGRN  (Green Economy) 1000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -1200.0000000000002  rub  @ 7.36 -> 6.16 TQTF.TCBR  (CyberSecurity) 1000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -105.45000000000005  rub  @ 7.36 -> 6.79 TQBR.TBIO  (Biotech) 185 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -439.9999999999995  rub  @ 6.93 -> 6.49 TQTF.TBUY  (BuyBack Leaders) 1000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -7334.999999999999  rub  @ 43.72 -> 29.05 TQTF.FXRL  (FinEx Акции российских компаний) 500 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -646.3500000000003  rub  @ 8.89 -> 7.5 TQBR.TSPX  (500 компаний США) 465 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TEUR2  (Заблокированные активы «Вечный портфель EUR») 9000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 68.98 -> 77.23 CNGDOTC.USD000UTSTOM  (Доллар США) 0 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TBIO2  (Тинькофф Biotech заблокированные активы) 180 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TSPX2  (Тинькофф США 500 заблокированные активы) 405 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 618.0  rub  @ 0.0 -> 309.0 SPBRU_OTC.US40637H1095  (Halozyme Therapeutics Inc) 2 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -59.40000000000008  rub  @ 9.13 -> 8.58 TQBR.TECH  (Технологии Америки) 108 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : -1040.0  rub  @ 7.07 -> 6.03 TQTF.TEMS  (Emerging Markets) 1000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 120.61000000000001  usd  @ 153.61 -> 274.22 SPBXM.RGLD  (Royal Gold) 1 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 4.590000000000003  usd  @ 72.41 -> 77.0 SPBXM.HALO  (Halozyme Therapeutics Inc) 1 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 8209.999999999998  rub  @ 4.48 -> 12.69 SPBRU.TGLD@  (Золото) 1000 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TIPO2  (Тинькофф Индекс IPO заблокированные активы) 1369 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиции 144384.81 + Свободные средства 65615.38 = 210000.19
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 576.6400000000003  rub  @ 7.34 -> 9.46 SPBRU.TRUR@  (Вечный портфель) 272 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиции 2573.12 + Свободные средства 4.85 = 2577.97
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 188117.63 = 188117.63
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиция : 241.22999999999692  rub  @ 158.36 -> 160.23 SPBRU.TMON@  (Денежный рынок) 129 
+04.07.2026 14:47:03 - TinvestPy.Accounts - INFO - - Позиции 20669.67 + Свободные средства 11464.34 = 32134.01
+04.07.2026 14:47:04 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+04.07.2026 14:47:04 - TinvestPy.Accounts - INFO - - Позиция : 4784.0  rub  @ 29427.0 -> 29726.0 SPBFUT.NAU6  (NASD-9.26 Nasdaq 100) 16 
+04.07.2026 14:47:04 - TinvestPy.Accounts - INFO - - Позиция : 6239.239999999986  rub  @ 1.96 -> 2.03 SPBRU.LQDT  (ВИМ – Ликвидность) 89132 
+04.07.2026 14:47:04 - TinvestPy.Accounts - INFO - - Позиции 180991.44000000003 + Свободные средства 211373.15 = 392364.59
+04.07.2026 14:47:04 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+04.07.2026 14:47:04 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - Учетная запись 2000274759
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -1508.8  rub  @ 8.11 -> 6.27 TQTF.TIPO  (Индекс IPO) 820 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -21599.999999999996  rub  @ 9.18 -> 6.78 TQBR.TEUR  (Вечный портфель Е) 9000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TECH2  (Тинькофф Технологии заблокированные активы) 229 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -2650.0000000000005  rub  @ 7.46 -> 4.81 TQTF.TGRN  (Green Economy) 1000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -1200.0000000000002  rub  @ 7.36 -> 6.16 TQTF.TCBR  (CyberSecurity) 1000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -105.45000000000005  rub  @ 7.36 -> 6.79 TQBR.TBIO  (Biotech) 185 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -439.9999999999995  rub  @ 6.93 -> 6.49 TQTF.TBUY  (BuyBack Leaders) 1000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -7334.999999999999  rub  @ 43.72 -> 29.05 TQTF.FXRL  (FinEx Акции российских компаний) 500 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -646.3500000000003  rub  @ 8.89 -> 7.5 TQBR.TSPX  (500 компаний США) 465 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TEUR2  (Заблокированные активы «Вечный портфель EUR») 9000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 68.98 -> 79.46 CNGDOTC.USD000UTSTOM  (Доллар США) 0 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TBIO2  (Тинькофф Biotech заблокированные активы) 180 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TSPX2  (Тинькофф США 500 заблокированные активы) 405 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 894.78  rub  @ 0.0 -> 447.39 SPBRU_OTC.US40637H1095  (Halozyme Therapeutics Inc) 2 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -59.40000000000008  rub  @ 9.13 -> 8.58 TQBR.TECH  (Технологии Америки) 108 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : -1040.0  rub  @ 7.07 -> 6.03 TQTF.TEMS  (Emerging Markets) 1000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 72.80000000000001  usd  @ 154.57 -> 227.37 SPBXM.RGLD  (Royal Gold) 1 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 54.44  usd  @ 72.81 -> 127.25 SPBXM.HALO  (Halozyme Therapeutics Inc) 1 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 8109.999999999999  rub  @ 4.48 -> 12.59 SPBRU.TGLD@  (Золото) 1000 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 0.0 -> 0.0 TQIF.TIPO2  (Тинькофф Индекс IPO заблокированные активы) 1369 
+01.08.2026 14:05:43 - TinvestPy.Accounts - INFO - - Позиции 145656.0 + Свободные средства 65649.01 = 211305.01
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - Учетная запись 2044742076
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиция : 617.4399999999998  rub  @ 7.34 -> 9.61 SPBRU.TRUR@  (Вечный портфель) 272 
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиции 2613.92 + Свободные средства 4.85 = 2618.77
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - Учетная запись 2208056958
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиция : 0.0  rub  @ 2.05 -> 2.05 SPBRU.LQDT  (ВИМ – Ликвидность) 91434 
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиции 187613.41999999998 + Свободные средства 354.04 = 187967.46
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - Учетная запись 2066010059
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - Учетная запись 2066012329
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиция : -985.600000000004  rub  @ 1327.4 -> 1282.6 TQBR.PLZL  (Полюс) 22 
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиции 28217.199999999997 + Свободные средства 62.15 = 28279.35
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - Учетная запись 2066015991
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиция : 644.75  rub  @ 161.53 -> 161.78 SPBRU.TMON@  (Денежный рынок) 2579 
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиции 417230.62 + Свободные средства 3006.63 = 420237.25
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - Учетная запись 2107093536
+01.08.2026 14:05:44 - TinvestPy.Accounts - INFO - - Позиции 0.0 + Свободные средства 0.0 = 0.0
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - Номер счета 1683969
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 56 @ 296.68 / 288.6 : -452.4799999999991
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - - Позиция TQBR.SNGSP (Сургнфгз-п) 480 @ 37.5 / 41.745 : 2037.5999999999988
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - - Позиция TQBR.AFKS (Система ао) 3800 @ 7.346 / 7.831 : 1843.0000000000011
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - - Свободные средства:
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO -   - 24708.83 RUB
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 3428.22
+28.11.2026 10:45:33 - FinamPy.Accounts - INFO - - Итого: 90665.83
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - Номер счета 1683969
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - - Позиция TQBR.SBER (Сбербанк) 56 @ 296.68 / 288.6 : -452.4799999999991
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - - Позиция TQBR.SNGSP (Сургнфгз-п) 480 @ 37.5 / 41.745 : 2037.5999999999988
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - - Позиция TQBR.AFKS (Система ао) 3800 @ 7.346 / 7.831 : 1843.0000000000011
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - - Свободные средства:
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO -   - 24703.86 RUB
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - - Нереализованная прибыль: 3428.22
+29.11.2026 15:15:44 - FinamPy.Accounts - INFO - - Итого: 90660.86
